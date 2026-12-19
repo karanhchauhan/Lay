@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "lay",
+    "slug": "lay",
+    "version": "0.2.4",
+    "icon": "./assets/lay-icon-people.png",
+    "orientation": "portrait",
+    "scheme": "lay-dev",
+    "userInterfaceStyle": "light",
+    "web": {
+      "bundler": "metro",
+      "name": "lay \u00b7 Mobile preview"
+    },
+    "android": {
+      "package": "com.lay.mobile.preview",
+      "versionCode": 5,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/lay-icon-people.png",
+        "backgroundColor": "#160C2B"
+      },
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "blockedPermissions": [
+        "android.permission.ACCESS_BACKGROUND_LOCATION",
+        "android.permission.FOREGROUND_SERVICE_LOCATION"
+      ]
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "plugins": [
+      "expo-secure-store",
+      "@maplibre/maplibre-react-native",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "lay uses your approximate area while the map is open. No exact pin, background tracking or location history.",
+          "locationAlwaysPermission": false,
+          "locationAlwaysAndWhenInUsePermission": false,
+          "motionUsagePermission": false,
+          "isAndroidMotionActivityEnabled": false,
+          "isIosBackgroundLocationEnabled": false,
+          "isAndroidBackgroundLocationEnabled": false,
+          "isAndroidForegroundServiceEnabled": false
+        }
+      ],
+      "expo-sharing"
+    ]
+  }
+}

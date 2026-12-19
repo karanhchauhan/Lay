@@ -1,0 +1,53 @@
+{
+  "name": "lay-mobile",
+  "version": "0.2.4",
+  "type": "module",
+  "private": true,
+  "main": "index.ts",
+  "scripts": {
+    "postinstall": "node scripts/prepare-map-worker.mjs",
+    "prestart": "node scripts/prepare-map-worker.mjs",
+    "preweb": "node scripts/prepare-map-worker.mjs",
+    "prebuild:web": "node scripts/prepare-map-worker.mjs",
+    "start": "expo start",
+    "web": "expo start --web --localhost",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --test-isolation=none tests/*.test.mjs",
+    "build:web": "expo export --platform web",
+    "build:mobile": "expo export --platform android --platform ios --output-dir dist-mobile",
+    "verify": "npm run typecheck && npm test"
+  },
+  "dependencies": {
+    "@expo-google-fonts/manrope": "^0.4.2",
+    "@expo/metro-runtime": "~57.0.16",
+    "@expo/vector-icons": "^15.1.1",
+    "@maplibre/maplibre-react-native": "^11.5.0",
+    "@supabase/supabase-js": "^2.117.3",
+    "expo": "~57.0.27",
+    "expo-crypto": "~57.0.3",
+    "expo-dev-client": "~57.0.19",
+    "expo-font": "~57.0.4",
+    "expo-linear-gradient": "~57.0.2",
+    "expo-location": "~57.0.20",
+    "expo-secure-store": "~57.0.4",
+    "expo-sharing": "~57.0.22",
+    "expo-status-bar": "~57.0.1",
+    "maplibre-gl": "^6.13.0",
+    "react": "19.2.3",
+    "react-dom": "^19.2.3",
+    "react-native": "0.86.3",
+    "react-native-safe-area-context": "~5.7.0",
+    "react-native-svg": "^15.15.4",
+    "react-native-url-polyfill": "^4.0.0",
+    "react-native-view-shot": "5.1.0",
+    "react-native-web": "^0.21.4"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.5.8",
+    "@types/react": "~19.2.2",
+    "@types/react-dom": "~19.2.0",
+    "typescript": "~6.0.3"
+  }
+}
