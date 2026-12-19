@@ -1,0 +1,4 @@
+[functions.anilist-oauth]
+# Provider GET callback is public; all client POST actions verify the Lay JWT against Auth.
+verify_jwt = false
+entrypoint = "./functions/anilist-oauth/index.js"
